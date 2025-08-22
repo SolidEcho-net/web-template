@@ -1,5 +1,5 @@
 {
-  "name": "SolidEcho.net",
+  "name": "Company",
   "version": "1.0.0",
   "description": "Website hosted on GitHub",
   "main": "index.js",
@@ -15,11 +15,7 @@
   "keywords": [],
   "author": "SolidEcho.net",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/SolidEcho-net/w/issues"
-  },
   "type": "module",
-  "homepage": "https://SolidEcho.net",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2",
     "@tailwindcss/cli": "^4.1.12",

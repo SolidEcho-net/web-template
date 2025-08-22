@@ -1,4 +1,4 @@
-## SolidEcho.net
+## Website template
 
 Simple website hosted on GitHub.
 
@@ -10,5 +10,5 @@ To run locally:
 - npm start
 - Open http://localhost:8080
 
-Just to build the files:
+To just to build the files:
 - npm run build
